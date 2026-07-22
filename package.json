@@ -1,0 +1,15 @@
+{
+  "name": "industrial-knowledge-platform",
+  "version": "1.0.0",
+  "description": "Industrial Knowledge Intelligence Platform using RAG and Generative AI",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "start:backend": "python3 start.py",
+    "install:client": "cd client && npm install",
+    "dev": "concurrently \"npm run start:backend\" \"npm run dev:client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
